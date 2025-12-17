@@ -1,0 +1,5 @@
+{
+  "name": "Humanizer AI",
+  "description": "An advanced text rewriting tool that converts AI-generated content into natural, human-like prose using Gemini models.",
+  "requestFramePermissions": []
+}
